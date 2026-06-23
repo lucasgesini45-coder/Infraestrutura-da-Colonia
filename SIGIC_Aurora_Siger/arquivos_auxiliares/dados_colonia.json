@@ -1,0 +1,97 @@
+{
+  "modulos": {
+    "Habitacao": {
+      "consumo": 50,
+      "prioridade": 10,
+      "armazenamento": 100,
+      "comunicacao": 8,
+      "status": "Ativo"
+    },
+    "CentroControle": {
+      "consumo": 70,
+      "prioridade": 10,
+      "armazenamento": 80,
+      "comunicacao": 10,
+      "status": "Ativo"
+    },
+    "ArmazenamentoEnergia": {
+      "consumo": 20,
+      "prioridade": 9,
+      "armazenamento": 500,
+      "comunicacao": 7,
+      "status": "Ativo"
+    },
+    "Agricultura": {
+      "consumo": 40,
+      "prioridade": 8,
+      "armazenamento": 150,
+      "comunicacao": 6,
+      "status": "Ativo"
+    },
+    "Laboratorio": {
+      "consumo": 60,
+      "prioridade": 7,
+      "armazenamento": 100,
+      "comunicacao": 8,
+      "status": "Ativo"
+    },
+    "Comunicacao": {
+      "consumo": 30,
+      "prioridade": 9,
+      "armazenamento": 50,
+      "comunicacao": 10,
+      "status": "Ativo"
+    },
+    "SuporteMedico": {
+      "consumo": 45,
+      "prioridade": 10,
+      "armazenamento": 120,
+      "comunicacao": 9,
+      "status": "Ativo"
+    },
+    "ProducaoOxigenio": {
+      "consumo": 55,
+      "prioridade": 10,
+      "armazenamento": 200,
+      "comunicacao": 8,
+      "status": "Ativo"
+    }
+  },
+
+  "grafo": {
+    "Habitacao": {
+      "SuporteMedico": 4,
+      "Agricultura": 6,
+      "ArmazenamentoEnergia": 8
+    },
+    "SuporteMedico": {
+      "Habitacao": 4,
+      "Laboratorio": 3
+    },
+    "Laboratorio": {
+      "SuporteMedico": 3,
+      "CentroControle": 7
+    },
+    "CentroControle": {
+      "Laboratorio": 7,
+      "Comunicacao": 3,
+      "ArmazenamentoEnergia": 5
+    },
+    "Comunicacao": {
+      "CentroControle": 3
+    },
+    "Agricultura": {
+      "Habitacao": 6,
+      "ProducaoOxigenio": 5
+    },
+    "ProducaoOxigenio": {
+      "Agricultura": 5,
+      "ArmazenamentoEnergia": 6
+    },
+    "ArmazenamentoEnergia": {
+      "Habitacao": 8,
+      "CentroControle": 5,
+      "ProducaoOxigenio": 6
+    }
+  }
+}
